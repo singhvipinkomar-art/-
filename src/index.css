@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas-bg: #FAF8F5;
+    --surface-white: #FFFFFF;
+    --navy-primary: #0F2347;
+    --navy-secondary: #1B3668;
+    --saffron-accent: #D96B08;
+    --saffron-hover: #B85604;
+    --text-ink: #172030;
+    --text-muted: #526075;
+    --hairline: #E6E0D6;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--canvas-bg);
+    color: var(--text-ink);
+    font-family: "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Tiro Devanagari Hindi", "Noto Sans Devanagari", serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth print styles for Digital Membership Receipt */
+@media print {
+  header,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  .print-receipt-area {
+    box-shadow: none !important;
+    border: 1.5px solid #0F2347 !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+  }
+}

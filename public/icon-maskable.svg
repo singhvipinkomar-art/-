@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Full-bleed solid navy background for Android maskable safe zone (15%+ padding) -->
+  <rect width="512" height="512" fill="#0F2347" />
+  <g transform="translate(256 256) scale(0.72) translate(-256 -256)">
+    <circle cx="256" cy="256" r="204" fill="#0F2347" stroke="#D96B08" stroke-width="16" />
+    <circle cx="256" cy="256" r="168" fill="none" stroke="#F59E0B" stroke-width="6" stroke-dasharray="16 14" />
+    <path d="M256 104C284 156 296 200 256 256C216 200 228 156 256 104Z" fill="#EA580C" />
+    <path d="M256 256C296 216 352 200 384 216C352 264 304 280 256 256Z" fill="#F59E0B" />
+    <path d="M256 256C216 216 160 200 128 216C160 264 208 280 256 256Z" fill="#F59E0B" />
+    <path d="M256 264C304 264 352 296 368 336C312 344 272 312 256 264Z" fill="#FFFFFF" fill-opacity="0.95" />
+    <path d="M256 264C208 264 160 296 144 336C200 344 240 312 256 264Z" fill="#FFFFFF" fill-opacity="0.95" />
+    <path d="M176 364H336" stroke="#F59E0B" stroke-width="16" stroke-linecap="round" />
+    <circle cx="256" cy="256" r="20" fill="#FFFFFF" />
+  </g>
+</svg>
